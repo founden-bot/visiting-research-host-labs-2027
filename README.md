@@ -6,6 +6,7 @@ Primary-source verified institutional pathways for **research students who alrea
 
 - **Interactive matcher (filter by research field, topic keyword, degree level, stay length, start date, visa lead time, and monthly budget + browse 898 comparable Labweave research labs):** https://labweave.co/labs/join/visiting
 - **Free browser application planner & lead-time calendar:** https://labweave.co/labs/join/application-plan
+- **Citable Zenodo archive (DOI):** https://doi.org/10.5281/zenodo.25819480
 - **License:** CC BY 4.0 (Labweave, verified December 31, 2026 directly from official registrar, graduate school, international office, and Erasmus+ pages).
 
 ## Summary of 16 Verified Host Pathways
